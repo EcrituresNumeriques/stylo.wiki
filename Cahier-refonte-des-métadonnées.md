@@ -31,10 +31,17 @@ On distingue deux usages pour cette fonctionnalité : les métadonnées d'un art
     - créer un template yaml custom 
     - ajout d'un masque clé:valeur
 2. standardisation du yaml par défaut article de revue
-3. arrimage à des API pour préremplir des valeurs de clé
+3. arrimage à des API pour préremplir des valeurs de clé (voir par exemple [#372](https://github.com/EcrituresNumeriques/stylo/issues/372)
     - la clé est fixe d'une revue à l'autre, mais la liste des valeurs possibles s'adapte 
     - Isidore 
     - API adhoc (mapping vers un fichier json ou api)
-4. mettre en place le système de métadonnées pour les corpus
+4. versionner les métadonnées
+5. mettre en place le système de métadonnées pour les corpus
 
-5. dans un second temps on travaillera sur les métadonnées pour les corpus.
+6. dans un second temps on travaillera sur les métadonnées pour les corpus.
+
+## Les problèmes à résoudre 
+
+- [ ] [#979](https://github.com/EcrituresNumeriques/stylo/issues/979) Intégrer le multilinguisme au volet des métadonnées
+- [ ] [#982](https://github.com/EcrituresNumeriques/stylo/issues/982) Le blocage des articles si le raw YAML n'est pas conforme avec le schéma de données
+- [ ] [#453](https://github.com/EcrituresNumeriques/stylo/issues/453) Sélectionne le modèle de métadonnées
