@@ -11,7 +11,7 @@ On distingue deux usages pour cette fonctionnalité : les métadonnées d'un art
 - Faire du volet métadonnées un composant à part entière (on pourra le réutiliser ailleurs comme dans les corpus)
 - Rendre le volet des métadonnées plus dynamique : 
   - Plutôt que d'avoir un volet qui contient toutes les métadonnées il faudrait pouvoir le peupler en fonction d'un scénario particulier (ex: article de revue, chapitre de livre, chapitre de thèse, document)
-  - Laisser aux usagers la possibilité d'ajouter un champ YAML personnalisé (ex: avec un formulaire contenant deux champs, clef:valeur) et indiquer que ce champ-là ne sera pas traiter par l'export
+  - Laisser aux usagers la possibilité d'ajouter un champ YAML personnalisé (ex: avec un formulaire contenant deux champs, clef:valeur) et indiquer que ce champ-là ne sera pas traité par l'export
   - Arrimer différentes API pour préremplir les valeurs de clé (ex: quelle autorité choisir pour les tags ?)
     - Il faut identifier les API que l'on peut utiliser (ex: Isidore)
 
@@ -37,7 +37,6 @@ On distingue deux usages pour cette fonctionnalité : les métadonnées d'un art
     - API adhoc (mapping vers un fichier json ou api)
 4. versionner les métadonnées
 5. mettre en place le système de métadonnées pour les corpus
-
 6. dans un second temps on travaillera sur les métadonnées pour les corpus.
 
 ## Les problèmes à résoudre 
