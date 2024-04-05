@@ -23,7 +23,7 @@ On distingue deux usages pour cette fonctionnalité : les métadonnées d'un art
 
 1. mettre à jour l'infrastructure pour qu'on puisse implémenter le reste → le masque s'adapte à un modèle de scénario donné quelque part:
     - 4 templates yaml prédéterminés:
-      - article de revue
+      - article de revue, cf le [scénario](https://demo.hedgedoc.org/B_IJWJzmQJaLGnS6lFBReg#)
       - chapitre de livre
       - chapitre de thèse
       - documents (travaux étudiants, propal, billets, notes de réunion, etc)
