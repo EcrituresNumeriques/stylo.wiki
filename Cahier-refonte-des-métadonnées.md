@@ -15,6 +15,14 @@ On distingue deux usages pour cette fonctionnalité : les métadonnées d'un art
   - Arrimer différentes API pour préremplir les valeurs de clé (ex: quelle autorité choisir pour les tags ?)
     - Il faut identifier les API que l'on peut utiliser (ex: Isidore)
 
+## Changements d'interface
+suite à une discussion Roch-Maïtané : 
+- Créer un écran dédié au remplissage des métadonnées
+  - le volet de droite à l'intérieur d'un document Stylo n'existera plus
+  - (court terme) on rajoute au niveau des icônes Supprimer / Dupliquer / Envoyer etc… une copie de la page Articles ou Corpus une icône pour accéder à l'écran des métadonnées (sûrement une page dédiée sauf si contre-indication)
+  - (long terme) refondre cette zone ^
+- Travail ergonomique de mise en page / simplification /mutualisation (?) des formulaires existants sur ce nouvel écran
+
 ## Work in Progress
 
 - Les différents scénarios pour l'éditeur de texte sont en cours de finalisation (la priorité est pour le scénario "article de revue")
