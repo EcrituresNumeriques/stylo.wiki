@@ -16,6 +16,7 @@ On distingue deux usages pour cette fonctionnalité : les métadonnées d'un art
     - Il faut identifier les API que l'on peut utiliser (ex: Isidore)
 
 ## Changements d'interface
+
 suite à une discussion Roch-Maïtané : 
 - Créer un écran dédié au remplissage des métadonnées
   - le volet de droite à l'intérieur d'un document Stylo n'existera plus
@@ -25,7 +26,7 @@ suite à une discussion Roch-Maïtané :
 
 ## Work in Progress
 
-- Les différents scénarios pour l'éditeur de texte sont en cours de finalisation (la priorité est pour le scénario "article de revue")
+- [X] Les différents scénarios pour l'éditeur de texte sont en cours de finalisation (la priorité est pour le scénario "article de revue")
 
 ## TO DO priorisée
 
@@ -52,3 +53,20 @@ suite à une discussion Roch-Maïtané :
 - [ ] [#979](https://github.com/EcrituresNumeriques/stylo/issues/979) Intégrer le multilinguisme au volet des métadonnées
 - [ ] [#982](https://github.com/EcrituresNumeriques/stylo/issues/982) Le blocage des articles si le raw YAML n'est pas conforme avec le schéma de données
 - [ ] [#453](https://github.com/EcrituresNumeriques/stylo/issues/453) Sélectionne le modèle de métadonnées
+
+## Rétro-calendrier (à valider):
+
+1. Réaliser le nouveau composant des métadonnées avec le choix d'un seul scénario possible (l'article de revue)
+2. Tester le nouveau composant (ce sera aussi l'occasion de vérifier la sélection de métadonnées, tous les exports doivent être testés)
+3. Créer de nouveaux scénarios (il faudrait qu'on puisse avoir la main pour créer ces scénarios, on passera par git + review pour les faire valider)
+4. Tester les nouveaux scénarios (ces tests conditionneront aussi les scénarios de métadonnées pour les corpus)
+5. Validation et déploiement en pre-prod
+6. Tests en preprod
+7. Validation et déploiement en prod (Stylo 3.1 ?)
+8. Intégration du nouveau composant métadonnées dans la fonctionnalité corpus avec un seul scénario possible (le dossier de revue)
+9. Tester avec tous les exports possibles
+10. Créer de nouveaux scénarios pour les corpus (livres, thèse, etc)
+11. Tester les nouveaux scénarios
+12. Validation et déploiement en preprod
+13. Tests en preprod
+14. Validation des tests et déploiement en prod (Stylo 3.1.2 ?)
