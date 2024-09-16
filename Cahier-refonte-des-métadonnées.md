@@ -57,16 +57,16 @@ suite à une discussion Roch-Maïtané :
 ## Rétro-calendrier (à valider):
 
 1. Réaliser le nouveau composant des métadonnées avec le choix d'un seul scénario possible (l'article de revue)
-2. Tester le nouveau composant (ce sera aussi l'occasion de vérifier la sélection de métadonnées, tous les exports doivent être testés)
+2. Tester le nouveau composant sur sa branche (ce sera aussi l'occasion de vérifier la sélection de métadonnées, tous les exports doivent être testés)
 3. Créer de nouveaux scénarios (il faudrait qu'on puisse avoir la main pour créer ces scénarios, on passera par git + review pour les faire valider)
-4. Tester les nouveaux scénarios (ces tests conditionneront aussi les scénarios de métadonnées pour les corpus)
+4. Tester les nouveaux scénarios sur la branche de dev (ces tests conditionneront aussi les scénarios de métadonnées pour les corpus)
 5. Validation et déploiement en pre-prod
 6. Tests en preprod
 7. Validation et déploiement en prod (Stylo 3.1 ?)
 8. Intégration du nouveau composant métadonnées dans la fonctionnalité corpus avec un seul scénario possible (le dossier de revue)
-9. Tester avec tous les exports possibles
+9. Tester avec tous les exports possibles sur la branche de dev
 10. Créer de nouveaux scénarios pour les corpus (livres, thèse, etc)
-11. Tester les nouveaux scénarios
+11. Tester les nouveaux scénarios sur la branche de dev
 12. Validation et déploiement en preprod
 13. Tests en preprod
 14. Validation des tests et déploiement en prod (Stylo 3.1.2 ?)
