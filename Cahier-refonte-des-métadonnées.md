@@ -30,8 +30,8 @@ suite à une discussion Roch-Maïtané :
 ## TO DO priorisée
 
 1. mettre à jour l'infrastructure pour qu'on puisse implémenter le reste → le masque s'adapte à un modèle de scénario donné quelque part:
-    - 4 templates yaml prédéterminés:
-      - article de revue, cf le [scénario](https://demo.hedgedoc.org/B_IJWJzmQJaLGnS6lFBReg#)
+    - [4 templates yaml prédéterminés](https://stylo.huma-num.fr/article/6566141eb6e34f00121abe02/preview):
+      - article de revue
       - chapitre de livre
       - chapitre de thèse
       - documents (travaux étudiants, propal, billets, notes de réunion, etc)
