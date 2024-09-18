@@ -1,3 +1,7 @@
+## Informations épinglées
+
+- Pour l'avancement du chantier, voir le [milestone](https://github.com/EcrituresNumeriques/stylo/milestone/5) concerné.
+
 ## Description 
 
 Le volet des métadonnées actuel est lié à l'éditeur de texte.
@@ -70,3 +74,31 @@ suite à une discussion Roch-Maïtané :
 12. Validation et déploiement en preprod
 13. Tests en preprod
 14. Validation des tests et déploiement en prod (Stylo 3.1.2 ?)
+
+## Compte-rendus des discussions
+
+### Point du 17 septembre 2024
+
+Tout d'abord le rétro-calendrier a été validé, nous commençons les développements de cette refonte avec un seul scénario : l'article de revue. Les autres scénarios seront ajoutés dans une seconde phase.
+
+Les besoins nécessaires au lancement du chantier sont :
+
+- Finaliser le scénario sur les articles en ajoutant les noms techniques (les clefs yaml) et les types de données qu'elles se verront affectées (des chaînes de caractères courtes ou longues, des entiers, des dates, etc.). Le ticket [#1019](https://github.com/EcrituresNumeriques/stylo/issues/1019) répond à ce premier besoin.
+
+Plusieurs points d'attention ont été soulevées pendant la discussion : 
+
+- Les métadonnées sont directement liées aux exports, en conséquence il faudra faire attention à ce que 1) la refonte soit toujours compatible avec les feuilles de transformations et 2) la refonte soit rétrocompatible avec tous les articles existant dans Stylo (puisque les métadonnées YAML sont entrées comme du texte dans la base)
+
+- Toutes les métadonnées liées aux articles et au dossier de revue seront gérées depuis le document Stylo (comme c'est le cas actuellement). Il faudra 1) penser des mécanismes pour faire remonter certaines informations au niveau du corpus (exemple, le titre du dossier) et 2) Faire attention que le formulaire des métadonnées ne soit pas une liste d'entrée infinie dans laquelle seul le scroll permet de circuler (ce qui est le cas actuellement).
+
+- Les scénarios de métadonnées doivent être modifiable par l'équipe de la Chaire (en respectant le protocole de modification via github, on ne pousse par sur `main` sans relecture)
+
+- Il nous manque une entrée dans les métadonnées au niveau des mot-clés. Nous devons ajouter une entrée "catégorie" de mot-clef, voir le ticket [#1020](https://github.com/EcrituresNumeriques/stylo/issues/1020)
+
+- Guillaume a posé la question de l'emplacement du choix de scénario de métadonnées dans Stylo, est-ce que le choix est fait lors de la création d'un document Stylo ou dans le mode édition d'un document ? (réponse donnée serait a priori dans le mode édition mais ça peut changer ?)
+
+- Roch a demandé s'il est envisageable de changer de scénario de métadonnées en cours d'écriture (exemple, transformation d'un article en chapitre de thèse). La réponse n'est pas évidente, proposition d'empiler les scénarios quitte à les différencier avec un préfixe.
+
+- Rappel du besoin de laisser la possibilité à un utilisateur d'ajouter une clef yaml personnalisé dans le formulaire. Néanmoins, l'informer que cette clef ne sera pas traitée lors de l'export (elle sera cependant présente dans les sources).
+
+- Marcello a demandé s'il ne faudrait pas penser dès maintenant au stockage des métadonnées en base dans MongoDB (plutôt qu'en texte) et lier les deux chantiers. Guillaume a répondu que ce n'était pas urgent et qu'on pouvait les dissocier.
