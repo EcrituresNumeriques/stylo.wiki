@@ -58,7 +58,7 @@ suite à une discussion Roch-Maïtané :
 - [ ] [#982](https://github.com/EcrituresNumeriques/stylo/issues/982) Le blocage des articles si le raw YAML n'est pas conforme avec le schéma de données
 - [ ] [#453](https://github.com/EcrituresNumeriques/stylo/issues/453) Sélectionne le modèle de métadonnées
 
-## Rétro-calendrier (à valider):
+## Rétro-calendrier:
 
 1. Réaliser le nouveau composant des métadonnées avec le choix d'un seul scénario possible (l'article de revue)
 2. Tester le nouveau composant sur sa branche (ce sera aussi l'occasion de vérifier la sélection de métadonnées, tous les exports doivent être testés)
