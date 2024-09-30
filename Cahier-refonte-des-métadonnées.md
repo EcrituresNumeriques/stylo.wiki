@@ -102,3 +102,11 @@ Plusieurs points d'attention ont été soulevées pendant la discussion : 
 - Rappel du besoin de laisser la possibilité à un utilisateur d'ajouter une clef yaml personnalisé dans le formulaire. Néanmoins, l'informer que cette clef ne sera pas traitée lors de l'export (elle sera cependant présente dans les sources).
 
 - Marcello a demandé s'il ne faudrait pas penser dès maintenant au stockage des métadonnées en base dans MongoDB (plutôt qu'en texte) et lier les deux chantiers. Guillaume a répondu que ce n'était pas urgent et qu'on pouvait les dissocier.
+
+## Proposition de découpage du chantier : 
+
+1. Résolution du problème du raw YAML ([#982](https://github.com/EcrituresNumeriques/stylo/issues/982))
+2. Créer le composant métadonnées
+3. Créer un bouton d'action pour éditer les métadonnées
+4. Créer un document selon un modèle de document
+5. Et en fonction du type de publication (volet éditeur)
