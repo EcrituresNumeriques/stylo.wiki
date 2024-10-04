@@ -138,12 +138,4 @@ Le point d'attention de cette restructuration sera la rétrocompatibilité avec 
 Le template de la preview HTML des articles était depuis les débuts de Stylo sur un dépôt framagit. Pour l'appeler, Stylo devait cloner tout le dépôt pour ne récupérer que quelques fichiers.
 @Thomas s'est occupé de rapatrier le template dans le dépôt Github, voir la pull request [#1022](https://github.com/EcrituresNumeriques/stylo/pull/1022). Ce changement a également été l'occasion de rattacher la génération de la preview à la pandoc-api et de supprimer une version de Pandoc encore intégrée à Stylo (le poids de Stylo a diminué d'1Go).
 
-En conséquence, l'installation d'une instance de Stylo est plus légère et ne nécessite plus de sous-module (pour récupérer le template de la preview). 
-
-## Proposition de découpage du chantier : 
-
-1. Résolution du problème du raw YAML ([#982](https://github.com/EcrituresNumeriques/stylo/issues/982))
-2. Créer le composant métadonnées
-3. Créer un bouton d'action pour éditer les métadonnées
-4. Créer un document selon un modèle de document
-5. Et en fonction du type de publication (volet éditeur)
+En conséquence, l'installation d'une instance de Stylo est plus légère et ne nécessite plus de sous-module (pour récupérer le template de la preview).
