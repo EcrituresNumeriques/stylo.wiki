@@ -103,6 +103,43 @@ Plusieurs points d'attention ont été soulevées pendant la discussion : 
 
 - Marcello a demandé s'il ne faudrait pas penser dès maintenant au stockage des métadonnées en base dans MongoDB (plutôt qu'en texte) et lier les deux chantiers. Guillaume a répondu que ce n'était pas urgent et qu'on pouvait les dissocier.
 
+### Point du 1er octobre 2024
+
+Au cours de l'atelier et de la réunion, nous avons abordé 3 axes de Stylo :
+
+- Le chantier des métadonnées
+- La refactorisation de la preview HTML (en termes d'architecture du code)
+
+**À propos du chantier des métadonnées:**
+
+Nous avons proposé de redécouper le chantier des métadonnées en plusieurs étapes.
+Chacune de ces étapes pourra faire l'objet d'une version avant de passer à la suivante.
+
+Nous avons proposé de découper le chantier comme suit:
+
+1. Résolution du bug du RAW YAML, voir le ticket
+   [#982](https://github.com/EcrituresNumeriques/stylo/issues/982) et la pull request [#1029](https://github.com/EcrituresNumeriques/stylo/pull/1029) qui répare ce problème.
+2. Création d'un composant "Métadonnées" dans Stylo (détacher le volet des métadonnées de l'éditeur et en créer un à part). On pourra effectuer des tests à ce moment-là dans la partie éditeur pour vérifier que tout fonctionne bien (en cours)
+3. Créer un bouton d'action pour éditer les métadonnées (ce bouton d'action pourra être inséré dans le gestionnaire d'articles, par exemple, pour appeler seulement le volet de métadonnées de l'article et les rendre accessibles en écriture sans avoir à entrer en mode édition)
+4. Créer un document selon un modèle de document (en fonction des scénarios, voir le méta-ticket
+[#1021](https://github.com/EcrituresNumeriques/stylo/issues/1021) listant tous les scénarios de métadonnées que nous avons préparé). À cette étape, nous donnerons priorité au scénario 'article de revue', en particulier sur la compatibilité avec les différents exports. Dans la continuité de ce qui est déjà disponible dans Stylo, nous pourrions distinguer les métadonnées saisies par l'auteur de celles saisies par l'éditeur (et ainsi distinguer différents cas d'usages spécifiques, exemple : export Sens Public, export TEI Commons Publishing)
+5. Créer un document en fonction du type de publication (chapitre de livre, chapitre de mémoire/thèse, article de revue, billet de blog, note de réunion, etc.)
+
+Tout au long de la semaine, le ticket
+[#1019](https://github.com/EcrituresNumeriques/stylo/issues/1019) a fait l'objet de discussions que nous pouvons résumer comme suit.
+
+- L'architecture des données actuelle en YAML dans Stylo peut être modifiée et adaptée pour être plus concise et mieux structurée (en déplaçant par exemple le champ titre traduit comme un sous-champ du titre). C'est une étape quasiment nécessaire surtout si on transforme les données dans MongoDB en entrées de la base et plus seulement en texte (on peut rendre les données accessibles aux requêtes GraphQL de cette manière).
+Le point d'attention de cette restructuration sera la rétrocompatibilité avec les anciens articles dans Stylo. Les articles existant doivent toujours fonctionner.
+
+- Le fonctionnement de Pandoc permet de baliser les valeurs affectées aux clés YAML en Markdown. Certaines métadonnées comme le titre font l'objet d'une fonction `strip-markdown()` pour supprimer la structuration Markdown et ne garder que le texte brut. @Guillaume fait la remarque que ce comportement peut avoir des effets indésirables en termes d'usage si ce n'est pas indiqué à l'utilisateur.
+
+**À propos de la refactorisation de la preview HTML**
+
+Le template de la preview HTML des articles était depuis les débuts de Stylo sur un dépôt framagit. Pour l'appeler, Stylo devait cloner tout le dépôt pour ne récupérer que quelques fichiers.
+@Thomas s'est occupé de rapatrier le template dans le dépôt Github, voir la pull request [#1022](https://github.com/EcrituresNumeriques/stylo/pull/1022). Ce changement a également été l'occasion de rattacher la génération de la preview à la pandoc-api et de supprimer une version de Pandoc encore intégrée à Stylo (le poids de Stylo a diminué d'1Go).
+
+En conséquence, l'installation d'une instance de Stylo est plus légère et ne nécessite plus de sous-module (pour récupérer le template de la preview). 
+
 ## Proposition de découpage du chantier : 
 
 1. Résolution du problème du raw YAML ([#982](https://github.com/EcrituresNumeriques/stylo/issues/982))
